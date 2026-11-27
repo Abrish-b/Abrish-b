@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <title>Abrham Bunaro - Full-Stack and Blockchain Engineer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <clipPath id="waveFront">
+      <path d="M0 160 Q150 196 300 160 T600 160 T900 160 T1200 160 T1500 160 T1800 160 T2100 160 T2400 160 V0 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+    <clipPath id="waveBack">
+      <path d="M0 178 Q150 146 300 178 T600 178 T900 178 T1200 178 T1500 178 T1800 178 T2100 178 T2400 178 V0 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="13s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#bg2)" opacity="0.45" clip-path="url(#waveBack)"/>
+  <rect width="1200" height="240" fill="url(#bg)" clip-path="url(#waveFront)"/>
+
+  <g>
+    <rect x="1000" y="36" width="26" height="26" rx="6" fill="#ccfbf1" opacity="0.25">
+      <animate attributeName="opacity" values="0.25;0.9;0.25;0.25" keyTimes="0;0.15;0.35;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1026" y="47" width="14" height="4" fill="#ccfbf1" opacity="0.3"/>
+    <rect x="1040" y="36" width="26" height="26" rx="6" fill="#ccfbf1" opacity="0.25">
+      <animate attributeName="opacity" values="0.25;0.25;0.9;0.25;0.25" keyTimes="0;0.2;0.35;0.55;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1066" y="47" width="14" height="4" fill="#ccfbf1" opacity="0.3"/>
+    <rect x="1080" y="36" width="26" height="26" rx="6" fill="#ccfbf1" opacity="0.25">
+      <animate attributeName="opacity" values="0.25;0.25;0.9;0.25;0.25" keyTimes="0;0.4;0.55;0.75;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="600" y="88" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff" letter-spacing="-1">Abrham Bunaro<animate attributeName="opacity" values="0;1" dur="1.2s" begin="0s"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="1.2s" begin="0s"/></text>
+  <text x="600" y="128" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#ccfbf1" letter-spacing="3">FULL-STACK &#38; BLOCKCHAIN ENGINEER<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4;1" dur="2s" begin="0s"/></text>
+</svg>
