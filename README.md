@@ -1,37 +1,123 @@
-<div align="center"><img src="https://ik.imagekit.io/okhb6yivn/limited%20store%20hours%208%20AM%20-%203%20PM.png?updatedAt=1746622135649" border="0"/></div>
-<h1 align="center">Hi 👋, I'm Abrham</h1>
-<h3 align="center">I am an Electrical Engineer and Junior full Stack Developer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abrish-b&label=Profile%20views&color=0e75b6&style=flat" alt="abrish-b" /> </p>
+<img src="./header.svg" alt="Abrham Bunaro, Full-Stack and Blockchain Engineer" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abrish-b" alt="abrish-b" /></a> </p>
+<a href="https://abrishcodes.et">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=0D9488&center=true&vCenter=true&width=620&lines=Institutional+DeFi+%40+Fairway;Stablecoin+%26+savings+dApps+on+Solana+and+Celo;Self-sovereign+identity+wallets+%26+Fayda+integrations;Building+from+Addis+Ababa+%F0%9F%87%AA%F0%9F%87%B9+for+the+world" alt="What I build" />
+</a>
 
-<p align="left"> <a href="https://twitter.com/abrish_bu" target="blank"><img src="https://img.shields.io/twitter/follow/abrish_bu?logo=twitter&style=for-the-badge" alt="abrish_bu" /></a> </p>
-
-- 🌱 I’m currently learning at ALX **Mid-level FullStack Developer**
-  
-- 🌐  Visit my portfolio website and see what I’ve been building! 🚀 [Protfolio](https://abrishcodes.netlify.app)
-
-- 💬 Ask me about **Python, Arduino, C, Bash, Javascript, React JS, Node JS, Next JS, Tailwind**
-
-- 📫 How to reach me **abrishbunaro@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/12HGjqVL1PbBi4BCL0VZk-MxZ2_eGi44n/view?usp=sharing](https://drive.google.com/file/d/12HGjqVL1PbBi4BCL0VZk-MxZ2_eGi44n/view?usp=sharing)
-
-- ⚡ Fun fact **I like Memes and Anime**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/abrish_bu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="abrish_bu" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/abrham bunaro" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abrham bunaro" height="30" width="40" /></a>
-<a href="https://instagram.com/abrish_bu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abrish_bu" height="30" width="40" /></a>
+<p>
+  <a href="https://abrishcodes.et"><img src="https://img.shields.io/badge/Portfolio-abrishcodes.et-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abrham-bunaro-26a1191aa/"><img src="https://img.shields.io/badge/LinkedIn-Abrham%20Bunaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/abrish_bu"><img src="https://img.shields.io/badge/X-@abrish__bu-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:abrishbunaro@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.vagrantup.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abrish-b&show_icons=true&locale=en&layout=compact" alt="abrish-b" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abrish-b&show_icons=true&locale=en" alt="abrish-b" /></p>
+### 👋 About me
 
-<p><img alt="GitHub Readme Streak Stats" src="https://streak-stats.demolab.com/?user=Abrish-b" /></p>
+I'm a full-stack and blockchain engineer based in **Addis Ababa, Ethiopia**. For the last three-plus years I've worked remotely for **[Fairway](https://fairway.global)**, a Finland-based startup building **institutional DeFi** and **digital identity** products.
+
+- 🔭 **Now:** building stablecoin and DeFi products at Fairway on **Solana**, **Celo** and **Cardano**
+- 🪪 **Identity:** SSI wallets on Hyperledger Identus, verifiable credentials, and integrations with **Fayda**, Ethiopia's national ID
+- 🏆 **Hackathons:** two top-10 finishes (ContraClear and the Fayda Hackathon) and a demo at **ETHGlobal Buenos Aires**
+- 🎓 B.Sc. Electrical & Computer Engineering, Hawassa University · ALX Software Engineering
+- 🌍 **Goal:** compete in the global market while building tools that matter at home
+- ⚡ **Off-screen:** memes and anime
+
+---
+
+### 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔁 <a href="https://contraclear.fairway.global">ContraClear</a></h4>
+      <img src="https://img.shields.io/badge/Top%2010-Hackathon-0d9488?style=flat-square" alt="Top 10" />
+      <p>Peer-to-peer OTC stablecoin swap on <b>Solana</b> for institutional DeFi. A Fairway team project.</p>
+      <sub><code>Solana</code> <code>TypeScript</code> <code>Next.js</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🐷 <a href="https://ethglobal.com/showcase/savelo-epjfi">Savelo</a></h4>
+      <img src="https://img.shields.io/badge/ETHGlobal-Buenos%20Aires-6366f1?style=flat-square" alt="ETHGlobal Buenos Aires" />
+      <p>Habit-based savings dApp on <b>Celo</b>, delivered as a Farcaster mini app. Users lock a commitment stake, keep a streak, and earn from the pool.</p>
+      <sub><code>Solidity</code> <code>Hardhat</code> <code>Next.js</code> <code>Wagmi</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💵 Stablecoin Wallet &amp; CBDC Dashboard</h4>
+      <img src="https://img.shields.io/badge/Top%2010-Fayda%20Hackathon-0d9488?style=flat-square" alt="Top 10 Fayda Hackathon" />
+      <p>A stablecoin wallet for users and a CBDC dashboard for the issuer, using Fayda ID for eligibility.</p>
+      <sub><code>Solidity</code> <code>Cardano</code> <code>Next.js</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🪪 <a href="https://github.com/fairway-global/fairway-id-wallet">Fairway ID Wallet</a></h4>
+      <img src="https://img.shields.io/badge/Open%20source-SSI-334155?style=flat-square" alt="Open source" />
+      <p>Mobile-first self-sovereign identity wallet with encrypted on-device credentials and DIDComm v2 exchange.</p>
+      <sub><code>Hyperledger Identus</code> <code>Next.js</code> <code>TypeScript</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛂 <a href="https://github.com/fairway-global/fairway-issuer-verifier-dashboard">SSI Issuer / Verifier Portal</a></h4>
+      <p>A dashboard where organisations set up proof requests, show a QR code and check verification results.</p>
+      <sub><code>Next.js 15</code> <code>Prisma</code> <code>PostgreSQL</code> <code>NextAuth</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎬 <a href="https://videobet.et">VideoBet</a></h4>
+      <p>Free streaming for English and Amharic films and series, now with live football too. No sign-up needed.</p>
+      <sub><code>Node.js</code> <code>Express</code> <code>EJS</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech stack
+
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,solidity,python,c,bash" alt="Languages" />
+
+**Front-end**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,figma" alt="Front-end" />
+
+**Back-end, data & DevOps**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,mongodb,mysql,flask,docker,vercel,cloudflare,linux,git" alt="Back-end and DevOps" />
+
+**Blockchain & identity**
+<br/>
+<img src="https://img.shields.io/badge/Solana-14F195?style=flat-square&logo=solana&logoColor=black" alt="Solana" />
+<img src="https://img.shields.io/badge/Celo-FCFF52?style=flat-square&logo=celo&logoColor=black" alt="Celo" />
+<img src="https://img.shields.io/badge/Cardano-0033AD?style=flat-square&logo=cardano&logoColor=white" alt="Cardano" />
+<img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat" />
+<img src="https://img.shields.io/badge/Wagmi-1C1B1B?style=flat-square&logo=ethereum&logoColor=white" alt="Wagmi" />
+<img src="https://img.shields.io/badge/Hyperledger%20Identus-2F3134?style=flat-square&logo=hyperledger&logoColor=white" alt="Hyperledger Identus" />
+<img src="https://img.shields.io/badge/DIDs%20%26%20VCs-0d9488?style=flat-square" alt="DIDs and verifiable credentials" />
+<img src="https://img.shields.io/badge/OAuth%202.0%20%2F%20OIDC-334155?style=flat-square&logo=openid&logoColor=white" alt="OAuth / OIDC" />
+
+---
+
+### 📊 GitHub activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Abrish-b&theme=transparent&hide_border=true&ring=0d9488&fire=0d9488&currStreakLabel=0d9488" alt="GitHub streak" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abrish-b&bg_color=00000000&color=64748b&line=0d9488&point=0f172a&area=true&area_color=0d9488&hide_border=true" alt="Contribution graph" width="100%" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Open to remote roles and collaborations in DeFi, stablecoins and digital identity. <a href="mailto:abrishbunaro@gmail.com">Let's talk →</a></sub>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=Abrish-b&label=Profile%20views&color=0d9488&style=flat" alt="Profile views" />
+</div>
+
+<img src="./footer.svg" width="100%" alt="" />
