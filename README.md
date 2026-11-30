@@ -49,7 +49,7 @@ I'm a full-stack and blockchain engineer based in **Addis Ababa, Ethiopia**. For
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Abrish-b/Fairway-wallet">💵 Stablecoin Wallet &amp; CBDC Dashboard</a></h4>
+      <h4>💵 <a href="https://github.com/Abrish-b/Fairway-wallet">Stablecoin Wallet &amp; CBDC Dashboard</a></h4>
       <img src="https://img.shields.io/badge/Top%2010-Fayda%20Hackathon-0d9488?style=flat-square" alt="Top 10 Fayda Hackathon" />
       <p>A stablecoin wallet for users and a CBDC dashboard for the issuer, using Fayda ID for eligibility.</p>
       <sub><code>Solidity</code> <code>Cardano</code> <code>Next.js</code></sub>
